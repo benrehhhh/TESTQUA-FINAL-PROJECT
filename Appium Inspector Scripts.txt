@@ -1,0 +1,8 @@
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:deviceName": "Android Emulator",
+  "appium:appPackage": "com.miui.calculator",
+  "appium:appActivity": ".cal.CalculatorActivity",
+  "appium:noReset": true
+}
